@@ -14,6 +14,8 @@
 
 ---
 
+![Fable Flavors homepage](docs/hero.jpg)
+
 ## Features
 
 - **Cinematic Visuals**: immersive hero sections with glassmorphism and premium typography.
