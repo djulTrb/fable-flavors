@@ -2,7 +2,7 @@
   
 # Fable Flavors - A Coastal Culinary Experience
 
-[![Live Demo](https://img.shields.io/badge/Live-Demo-6D28D9?style=for-the-badge)](https://app-noted.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-6D28D9?style=for-the-badge)](https://fableflavor.netlify.app)
 [![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
 [![GSAP](https://img.shields.io/badge/Animations-GSAP-green?style=for-the-badge)](https://greensock.com/gsap/)
